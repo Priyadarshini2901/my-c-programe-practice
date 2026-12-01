@@ -1,9 +1,14 @@
-#iclude<stdio.h>
+#include<stdio.h>
 int main()
-{   
-   for("i=10; i>=1;i--)
-   {
-     printf("%d\n",i);
-   }
-    return 0;
- }
+{
+    int n,sum=0,digit;
+    scanf("%d",&n);
+    while(n!=0)
+    {
+    digit=n%10;
+    sum=sum+digit;
+    n=n/10;
+    }
+    printf("%d",sum); 
+}
+

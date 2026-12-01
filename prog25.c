@@ -1,11 +1,11 @@
 #include<stdio.h>
-int main()
+int main()\
 {
-  for(int i=0;i,\<50;i++
-  {
-  if(i%2==0)
-  {
-  printf("%d",i);
-  }
-  }
-  }
+  int n;
+  scanf("%d",&n);
+  if( n%2== 0)
+    printf("even");
+  else
+    printf("odd");
+    return 0;
+  }    

@@ -1,12 +1,11 @@
-#include<stdio.h>
+#inculed<stdio.h>
 int main()
 {
-   int num,i;
-   scanf("%d",&num);
-   printf("\n multiplication %d:\n",num);
-   for(i=1; i<=10; i++)
-   {
-      printf("%d*%d=%d\n",num,i,num * i);
-   }
-   return 0;
-   }   
+    int age;
+     scanf("%d",&age);
+     if(age >=0)
+       printf("eligibility");
+     else
+       printf("not eligibility);
+     return 0;
+}         

@@ -1,10 +1,18 @@
 #include<stdio.h>
 int main()
 {
-  int i;
-  scanf("%d",&i);
-  for(int i=0; i<10; i++);
+  int n,count=0;
+  scanf("%d",&n);
+  for (int i=1; i<n;i++)
   {
-    printf("%d",i);
+  if(n%i==0)
+      count++;
   }
+  if(n>1&&count==2)
+    printf("prime number");
+  else
+    printf(" not a prime number");
+    
+  return 0;
+    
 }

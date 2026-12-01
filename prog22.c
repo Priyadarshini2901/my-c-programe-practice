@@ -1,21 +1,12 @@
 #include<stdio.h>
 int main()
 {
-   int age;scanf("%d",&age);
-   if(age>=18)
-   printf("welcomr to vote");
-{   
-   if(age>=65 &&age<=100)
+   int num,i;
+   scanf("%d",&num);
+   printf("\n multiplication %d:\n",num);
+   for(i=1; i<=10; i++)
    {
-   printf("groundfloor")
-   }
-   else
-   {
-   printf("first floor");
-   }
-   }else
-   {
-   print("go water chutti tv");
+      printf("%d*%d=%d\n",num,i,num * i);
    }
    return 0;
-   }
+   }   
